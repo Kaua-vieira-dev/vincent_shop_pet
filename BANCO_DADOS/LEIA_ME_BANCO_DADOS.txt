@@ -1,0 +1,44 @@
+======================================================================
+INSTRUCOES DE BANCO DE DADOS E EXECUCAO - VETPET MANAGER
+======================================================================
+Sistema: Gestao de Clinica Veterinaria e Pet Shop
+Tema: Cadastro de Tutores, Animais/Pets e Servicos (Banho e Tosa,
+      Consulta Veterinaria e Vacinacao).
+
+----------------------------------------------------------------------
+1. DADOS DO BANCO DE DADOS (MYSQL - PADRAO HEIDISQL)
+----------------------------------------------------------------------
+- Nome do Banco : clinica_veterinaria
+- Host / Porta  : localhost / 3306
+- Usuario       : root
+- Senha         : (vazia / "")
+- Script SQL    : BANCO_DADOS/script_banco_mysql_heidisql.sql
+
+Alternativa PostgreSQL:
+- Nome do Banco : clinica_veterinaria
+- Host / Porta  : localhost / 5432
+- Usuario       : postgres
+- Senha         : postgres
+- Script SQL    : BANCO_DADOS/script_banco_postgres.sql
+
+Observacao: Caso nenhum servidor MySQL ou PostgreSQL esteja ativo no
+computador durante a execucao, a classe ConexaoJDBC inicia um banco
+JDBC local compativel com MySQL com as 3 tabelas e dados pre-carregados.
+
+----------------------------------------------------------------------
+2. USUARIOS DE TESTE (LOGIN NO SISTEMA)
+----------------------------------------------------------------------
+- Login: admin      | Senha: 1234
+- Login: atendente  | Senha: 1234
+
+----------------------------------------------------------------------
+3. COMO IMPORTAR E EXECUTAR NO ECLIPSE
+----------------------------------------------------------------------
+1. Abra o Eclipse IDE.
+2. Menu File -> Import... -> General -> Existing Projects into Workspace.
+3. Selecione a pasta PROJETO e clique em Finish.
+4. (Opcional) Execute BANCO_DADOS/script_banco_mysql_heidisql.sql no
+   HeidiSQL / MySQL caso queira criar o banco manualmente.
+5. Abra: src/br/edu/pucgoias/clinica/principal/Principal.java
+6. Botao direito -> Run As -> Java Application.
+======================================================================
